@@ -13,7 +13,7 @@ virtualenv==20.0.20 # Virtual Python Environment builder
 pytest==5.4.3 # pytest: simple powerful testing with Python
 autopep8==1.5.3 # A tool that automatically formats Python code to conform to the PEP 8 style guide
 flake8==3.8.3 # The modular source code checker: pep8, pyflakes and co
-black==19.10b0 # The uncompromising code formatter.
+black==26.3.1 # The uncompromising code formatter.
 pylint==2.5.3 # python code static checker
 pycodestyle==2.6.0 # Python style guide checker
 pydocstyle==5.0.2 # Python docstring style checker
