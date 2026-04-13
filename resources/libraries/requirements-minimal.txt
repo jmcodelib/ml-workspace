@@ -10,7 +10,7 @@ h5py==2.10.0 # Read and write HDF5 files from Python
 seaborn==0.10.1 # Python visualization library based on matplotlib  - Basic
 SQLAlchemy==1.3.18 # Database Abstraction Library
 virtualenv==20.0.20 # Virtual Python Environment builder
-pytest==5.4.3 # pytest: simple powerful testing with Python
+pytest==9.0.3 # pytest: simple powerful testing with Python
 autopep8==1.5.3 # A tool that automatically formats Python code to conform to the PEP 8 style guide
 flake8==3.8.3 # The modular source code checker: pep8, pyflakes and co
 black==19.10b0 # The uncompromising code formatter.
