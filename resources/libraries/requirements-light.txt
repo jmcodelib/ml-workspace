@@ -2,7 +2,7 @@
 
 ## ML Frameworks
 # tensorflow & pytorch are installed via conda
-keras==2.3.1 # Deep Learning for humans
+keras==3.13.2 # Deep Learning for humans
 xgboost==0.90 # Scalable, Portable and Distributed Gradient Boosting
 scikit-learn==0.22.1 # A set of python modules for machine learning and data mining
 statsmodels==0.11.0 # Statistical modeling and econometrics in Python
